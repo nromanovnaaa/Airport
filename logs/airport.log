@@ -1,0 +1,30 @@
+16:25:12.569 [main] INFO  com.kachanova.airport.coordination.Airport - Airport initialized with 3 gates
+16:25:12.576 [pool-2-thread-1] INFO  com.kachanova.airport.entity.Aircraft - Aircraft SU-100 entered the airspace
+16:25:12.576 [pool-2-thread-2] INFO  com.kachanova.airport.entity.Aircraft - Aircraft S7-200 entered the airspace
+16:25:12.576 [pool-2-thread-3] INFO  com.kachanova.airport.entity.Aircraft - Aircraft AFL-300 entered the airspace
+16:25:12.577 [pool-2-thread-4] INFO  com.kachanova.airport.entity.Aircraft - Aircraft U6-400 entered the airspace
+16:25:12.578 [pool-2-thread-1] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft SU-100 is approaching
+16:25:12.578 [pool-2-thread-2] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft S7-200 is approaching
+16:25:12.578 [pool-2-thread-3] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft AFL-300 is approaching
+16:25:12.578 [pool-2-thread-4] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft U6-400 is approaching
+16:25:12.781 [pool-2-thread-2] INFO  com.kachanova.airport.coordination.Airport - Aircraft S7-200 acquired gate G1
+16:25:12.781 [pool-2-thread-2] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft S7-200 docked at gate G1
+16:25:12.781 [pool-2-thread-3] INFO  com.kachanova.airport.coordination.Airport - Aircraft AFL-300 acquired gate G2
+16:25:12.782 [pool-2-thread-3] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft AFL-300 docked at gate G2
+16:25:12.782 [pool-2-thread-4] INFO  com.kachanova.airport.coordination.Airport - Aircraft U6-400 acquired gate G3
+16:25:12.782 [pool-2-thread-4] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft U6-400 docked at gate G3
+16:25:12.782 [pool-2-thread-1] INFO  com.kachanova.airport.coordination.Airport - Aircraft SU-100 waits for a free gate
+16:25:12.983 [pool-2-thread-2] INFO  com.kachanova.airport.lifecycle.Servicing - Aircraft S7-200 starts servicing
+16:25:12.984 [pool-2-thread-3] INFO  com.kachanova.airport.lifecycle.Servicing - Aircraft AFL-300 starts servicing
+16:25:12.984 [pool-2-thread-4] INFO  com.kachanova.airport.lifecycle.Servicing - Aircraft U6-400 starts servicing
+16:25:13.304 [pool-2-thread-3] INFO  com.kachanova.airport.coordination.Airport - Gate G2 released
+16:25:13.308 [pool-2-thread-3] INFO  com.kachanova.airport.entity.Aircraft - Aircraft AFL-300 successfully completed its flight cycle
+16:25:13.309 [pool-2-thread-2] INFO  com.kachanova.airport.coordination.Airport - Gate G1 released
+16:25:13.310 [pool-2-thread-2] INFO  com.kachanova.airport.entity.Aircraft - Aircraft S7-200 successfully completed its flight cycle
+16:25:13.311 [pool-2-thread-4] INFO  com.kachanova.airport.coordination.Airport - Gate G3 released
+16:25:13.312 [pool-2-thread-4] INFO  com.kachanova.airport.entity.Aircraft - Aircraft U6-400 successfully completed its flight cycle
+16:25:13.312 [pool-2-thread-1] INFO  com.kachanova.airport.coordination.Airport - Aircraft SU-100 acquired gate G2
+16:25:13.312 [pool-2-thread-1] INFO  com.kachanova.airport.lifecycle.Approaching - Aircraft SU-100 docked at gate G2
+16:25:13.515 [pool-2-thread-1] INFO  com.kachanova.airport.lifecycle.Servicing - Aircraft SU-100 starts servicing
+16:25:13.817 [pool-2-thread-1] INFO  com.kachanova.airport.coordination.Airport - Gate G2 released
+16:25:13.817 [pool-2-thread-1] INFO  com.kachanova.airport.entity.Aircraft - Aircraft SU-100 successfully completed its flight cycle

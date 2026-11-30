@@ -1,4 +1,4 @@
-package com.kachanova.airport.entities;
+package com.kachanova.airport.entity;
 
 // Immutable gate description. Occupancy is tracked by the Airport coordinator, not here.
 public record Gate(String id) {
